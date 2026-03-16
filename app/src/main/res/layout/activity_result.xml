@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#1A1A2E">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🏁 KẾT QUẢ"
+        android:textSize="32sp"
+        android:textColor="#E94560"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Hiển thị điểm -->
+    <TextView
+        android:id="@+id/tvFinalScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⭐ Điểm của bạn: 0"
+        android:textSize="28sp"
+        android:textColor="#FFD700"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:id="@+id/tvTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tổng điểm tối đa: 100"
+        android:textSize="16sp"
+        android:textColor="#AAAAAA"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:id="@+id/tvMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cố gắng hơn nhé!"
+        android:textSize="20sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="48dp"/>
+
+    <!-- Nhập tên người chơi -->
+    <EditText
+        android:id="@+id/etPlayerName"
+        android:layout_width="280dp"
+        android:layout_height="56dp"
+        android:hint="Nhập tên của bạn..."
+        android:textColor="#FFFFFF"
+        android:textColorHint="#888888"
+        android:backgroundTint="#E94560"
+        android:padding="8dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Nút lưu điểm -->
+    <Button
+        android:id="@+id/btnSaveScore"
+        android:layout_width="240dp"
+        android:layout_height="56dp"
+        android:text="💾  LƯU ĐIỂM"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#E94560"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Nút chơi lại -->
+    <Button
+        android:id="@+id/btnPlayAgain"
+        android:layout_width="240dp"
+        android:layout_height="56dp"
+        android:text="🔄  CHƠI LẠI"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#0F3460"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Nút về màn hình chính -->
+    <Button
+        android:id="@+id/btnHome"
+        android:layout_width="240dp"
+        android:layout_height="56dp"
+        android:text="🏠  VỀ TRANG CHỦ"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#16213E"/>
+
+</LinearLayout>
